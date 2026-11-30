@@ -1,0 +1,54 @@
+body{
+    margin: 0px;
+}
+
+.header{
+    background-color: black;
+    display: flex;
+    gap: 400px;
+    
+}
+
+.header img{
+    width: 150px;
+    height: 100px;
+}
+
+ .header ul{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.header ul li a{
+    color: white;
+    text-decoration: none;
+    
+
+}
+
+.header p{
+      margin-top: 40px;
+
+}
+
+.header p a {
+    color:white;
+    text-decoration: none;
+}
+
+.presentation{
+    background-color:#E8F5F1;
+}
+
+.presentation h1{
+    color: #065C0C;
+}
+
+.
+
+.presentation img {
+    display: block;
+    margin-left: auto;
+    margin-top: -150px;
+}
