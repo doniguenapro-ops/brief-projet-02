@@ -35,6 +35,17 @@ body{
 .header p a {
     color:white;
     text-decoration: none;
+    
+}
+
+main{
+    display: flex;
+    gap:120px;
+    margin-top:20px;
+    margin-left:40px;
+
+    
+
 }
 
 .presentation{
@@ -43,12 +54,83 @@ body{
 
 .presentation h1{
     color: #065C0C;
+   
 }
 
-.
 
 .presentation img {
     display: block;
     margin-left: auto;
     margin-top: -150px;
 }
+
+.presentation p {
+ font-size: 26px;
+}
+
+.pepiniere{
+    background-color:#E8F5F1 ;
+     width: 388px;
+    height: 418px;
+    border-radius: 10%;
+}
+.pepiniere h2{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+.pepiniere p {
+    font-size: 26px;
+}
+
+.pepiniere a {
+    background-color:green ;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+.Mise{
+    background-color:#E8F5F1 ;
+     width: 388px;
+    height: 418px;
+    border-radius: 10%;
+}
+.Mise h2{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+.Mise p {
+    font-size: 26px;
+}
+
+.Mise a {
+    background-color:green ;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+.contact{
+    background-color:#E8F5F1 ;
+     width: 388px;
+    height: 418px;
+    border-radius: 10%;}
+
+    .Mcontact h2{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;}
+    .contact a {
+    background-color:green ;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;}
