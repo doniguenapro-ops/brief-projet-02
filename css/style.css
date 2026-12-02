@@ -44,8 +44,6 @@ main{
     margin-top:20px;
     margin-left:40px;
 
-    
-
 }
 
 .presentation{
@@ -122,9 +120,13 @@ font-size: 30px;
     background-color:#E8F5F1 ;
      width: 388px;
     height: 418px;
-    border-radius: 10%;}
+    border-radius: 10%;
+display: flex;
+flex-direction: column;
+gap: 100px;
+}
 
-    .Mcontact h2{
+.contact h2{
 color: #065C0C;
 margin-left: 120px;
 font-size: 30px;}
@@ -134,3 +136,197 @@ font-size: 30px;}
     border-radius: 10%;
     text-decoration: none;
     color: white;}
+
+
+
+
+.etapespepi{
+    background-color:#E8F5F1;
+}
+
+.etapespepi h1{
+    color: #065C0C;
+    font-size: 50px;
+   
+}
+
+
+.etapespepi img {
+    display: block;
+    margin-left: auto;
+    margin-top: -252px;
+}
+
+.etapespepi ol  a  {
+ font-size: 26px;
+ color:black;
+ text-decoration: none;
+
+}
+
+.pepi1{
+    font-size: 25px;
+}
+
+h2{
+    color:#29D634
+}
+
+
+
+#etape1{
+    background-color:#E8F5F1 ;
+    height: 500px;
+    border-radius: 5%;  
+}
+ #etape1 h3{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+#etape1 p{
+    font-size: 26px;
+}
+
+#etape1 a h4{
+    background-color:green ;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+#etape1 video{
+margin-left:1000px;
+margin-top: -225px;
+
+}
+
+
+
+#etape2{
+    background-color:white ;
+    height:500PX;
+    border-radius: 5%;  
+}
+ #etape2 h3{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+#etape2 p{
+    font-size: 26px;
+}
+
+#etape2 a h4{
+    background-color:green ;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+#etape2 video{
+margin-left:1000px;
+margin-top: -225px;
+}
+
+
+#etape3{
+    background-color:#E8F5F1 ;
+    height: 500px;
+    border-radius: 5%;  
+}
+ #etape3 h3{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+#etape3 p{
+    font-size: 26px;
+}
+
+#etape3 a h4{
+    background-color:green ;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+#etape3 video{
+margin-left:1000px;
+margin-top: -150px;
+}
+
+
+
+#etape4{
+    background-color:white ;
+    height: 500px;
+    border-radius: 5%;  
+}
+ #etape4 h3{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+#etape4 p{
+    font-size: 26px;
+}
+
+#etape4 a h4{
+    background-color:green ;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+#etape4 video{
+margin-left:1000px;
+margin-top: -300px;
+}
+
+#etape5{
+    background-color:#E8F5F1 ;
+    height: 500px;
+    border-radius: 5%;  
+}
+ #etape5 h3{
+color: #065C0C;
+margin-left: 120px;
+font-size: 30px;
+}
+
+#etape5 p{
+    font-size: 26px;
+}
+
+#etape5  h4 a{
+    background-color:green ;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 10%;
+    text-decoration: none;
+    color: white;
+
+}
+
+#etape5 video{
+margin-left:1000px;
+margin-top: -400px;
+
+}
