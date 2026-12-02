@@ -1,3 +1,8 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
 body{
     margin: 0px;
 }
@@ -52,6 +57,7 @@ main{
 
 .presentation h1{
     color: #065C0C;
+    font-family:'Montserrat',sans-serif;
    
 }
 
@@ -64,30 +70,36 @@ main{
 
 .presentation p {
  font-size: 26px;
+ font-family:'open sans',sans-serif;
 }
 
 .pepiniere{
     background-color:#E8F5F1 ;
      width: 388px;
-    height: 418px;
+    height: 360px;
     border-radius: 10%;
 }
 .pepiniere h2{
 color: #065C0C;
 margin-left: 120px;
 font-size: 30px;
+font-family:'Montserrat',sans-serif;
 }
 
 .pepiniere p {
+    margin-left: 20px;
     font-size: 26px;
+    font-family:'open sans',sans-serif;
 }
 
-.pepiniere a {
+.pepiniere h3 a {
     background-color:green ;
     font-size: 30px;
     border-radius: 10%;
     text-decoration: none;
     color: white;
+    margin-left: 40px;
+    font-family:'Montserrat',sans-serif;
 
 }
 
@@ -101,18 +113,21 @@ font-size: 30px;
 color: #065C0C;
 margin-left: 120px;
 font-size: 30px;
+font-family:'Montserrat',sans-serif;
 }
 
 .Mise p {
     font-size: 26px;
+    font-family:'open sans',sans-serif;
 }
 
-.Mise a {
+.Mise h3 a {
     background-color:green ;
     font-size: 30px;
     border-radius: 10%;
     text-decoration: none;
     color: white;
+    font-family:'Montserrat',sans-serif;
 
 }
 
@@ -130,12 +145,14 @@ gap: 100px;
 color: #065C0C;
 margin-left: 120px;
 font-size: 30px;}
-    .contact a {
+    .contact a h3{
     background-color:green ;
     font-size: 30px;
     border-radius: 10%;
     text-decoration: none;
-    color: white;}
+    color: white;
+    font-family:'Montserrat',sans-serif;
+}
 
 
 
@@ -297,7 +314,7 @@ font-size: 30px;
 
 #etape4 video{
 margin-left:1000px;
-margin-top: -300px;
+margin-top: -200px;
 }
 
 #etape5{
