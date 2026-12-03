@@ -107,6 +107,7 @@ font-family:'Montserrat',sans-serif;
     font-size: 26px;
     font-family:'open sans',sans-serif;
      padding-bottom: 30px;
+     color: ;
 }
 .pepiniere h3{
    
@@ -131,7 +132,7 @@ font-family:'Montserrat',sans-serif;
 }
 .Mise h2{
 color: #065C0C;
-margin-left: 120px;
+margin-left: 80px;
 font-size: 30px;
 font-family:'Montserrat',sans-serif;
 }
@@ -165,7 +166,7 @@ gap: 220px;
 
 .contact h2{
 color: #065C0C;
-margin-left: 120px;
+margin-left: 80px;
 font-size: 30px;}
 
     .contact h3 a {
@@ -494,7 +495,8 @@ font-family:'Montserrat',sans-serif;
 
 #etape6 video{
 margin-left:1000px;
-margin-top: -280px;
+margin-top: -300px;
+padding-bottom: 200px;
 }
 
 
@@ -533,7 +535,9 @@ font-family:'Montserrat',sans-serif;
 
 #etape7 video{
 margin-left:1000px;
-margin-top: -280px;
+margin-top: -300px;
+padding-bottom: 250px;
+
 }
 
 #etape8{
@@ -552,6 +556,7 @@ font-family:'Montserrat',sans-serif;
     font-size: 26px;
     margin-left: 20px;
     padding-bottom: 50px;
+    font-family:'open sans',sans-serif;
 }
 
 #etape8  a h4 {
@@ -569,7 +574,9 @@ font-family:'Montserrat',sans-serif;
 
 #etape8 video{
 margin-left:1000px;
-margin-top: -280px;
+margin-top: -300px;
+padding-bottom: 250px;
+
 }
 
 #etape9{
@@ -606,7 +613,8 @@ font-family:'Montserrat',sans-serif;
 
 #etape9 video{
 margin-left:1000px;
-margin-top: -280px;
+margin-top: -300px;
+padding-bottom:250px; ;
 }
 
 
