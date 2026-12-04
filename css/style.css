@@ -3,6 +3,8 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
+/*page d'accueil*/
+
 body{
     margin: 0px;
 }
@@ -21,38 +23,40 @@ body{
 
  .header ul{
     display: flex;
-    gap: 20px;
-    margin-top: 40px;
+    gap: 30px;
+    margin-top: 35px;
+    margin-left: -150px;
 }
 
 .header ul li a{
     display:inline-block;
-    color: white;
-    font-size: 20px;
+    color:#90EE90;
+    font-size: 30px;
     text-decoration: none;
     transition: transform 0.3s ease,color 0,3s ease;
 }
 
 .header ul li a:hover {
     transform: scale(1.2);
-     color: blue;}
+     color:#B0E0E6 ;}
 
 .header p{
-      margin-top: 40px;
+      margin-top: 35px;
+      margin-left: -40px;
 
 }
 
 .header p a {
      display:inline-block;
-     font-size: 20px;
-    color:white;
+     font-size: 30px;
+    color:#90EE90;
     text-decoration: none;
     transition: transform 0.3s ease,color 0,3s ease;    
 }
 
 .header p a:hover {
     transform: scale(1.2);
-     color: blue;}
+     color: #B0E0E6;}
 
 
 
@@ -97,7 +101,7 @@ main{
 }
 .pepiniere h2{
 color: #065C0C;
-margin-left: 120px;
+margin-left: -230px;
 font-size: 30px;
 font-family:'Montserrat',sans-serif;
 }
@@ -107,11 +111,9 @@ font-family:'Montserrat',sans-serif;
     font-size: 26px;
     font-family:'open sans',sans-serif;
      padding-bottom: 30px;
-     color: ;
+     
 }
-.pepiniere h3{
-   
-}
+
 .pepiniere h3 a {
     background-color:green ;
     font-size: 30px;
@@ -132,7 +134,7 @@ font-family:'Montserrat',sans-serif;
 }
 .Mise h2{
 color: #065C0C;
-margin-left: 80px;
+margin-left: -260px;
 font-size: 30px;
 font-family:'Montserrat',sans-serif;
 }
@@ -166,7 +168,7 @@ gap: 220px;
 
 .contact h2{
 color: #065C0C;
-margin-left: 80px;
+margin-left: -280px;
 font-size: 30px;}
 
     .contact h3 a {
@@ -180,7 +182,7 @@ font-size: 30px;}
 }
 
 
-
+/* page pepiniere*/
 
 .etapespepi{
     background-color:#E8F5F1;
@@ -203,23 +205,34 @@ font-size: 30px;}
 }
 
 .etapespepi ol  a  {
+display:flex;
+flex-direction: column;
+margin-left:70px;
  font-size: 26px;
  color:black;
  text-decoration: none;
  font-family:'open sans',sans-serif;
+ transition:transform 0,3s ease ;color: 0,3s ease;
 
+}
+
+.etapespepi ol a:hover {
+    transform: scale(1.1);
+     color:#90EE90;
 }
 
 .pepi1{
     font-size: 25px;
-    margin-left: 20px;
+    margin-left: 40px;
+    padding-left: 50px;
     font-family:'open sans',sans-serif;
 }
 
 h2{
     color:#29D634;
     font-family:'Montserrat',sans-serif;
-    margin-left: 20px;
+    margin-left: 40px;
+    padding-left: 350px;
 }
 
 
@@ -240,7 +253,7 @@ margin-left: 300px;
 #etape1 p{
     font-size: 26px;
     font-family:'open sans',sans-serif;
-    margin-left: 20px;
+    margin-left: 60px;
 }
 
 #etape1 a h4{
@@ -251,7 +264,7 @@ margin-left: 300px;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-     margin-left: 300px;
+     margin-left: 360px;
 
 }
 
@@ -273,7 +286,7 @@ color: #065C0C;
 margin-left: 120px;
 font-size: 30px;
 font-family:'Montserrat',sans-serif;
-margin-left: 300px;
+margin-left: 350px;
 }
 
 #etape2 p{
@@ -290,7 +303,7 @@ margin-left: 300px;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-     margin-left: 300px;
+     margin-left: 370px;
 
 }
 
@@ -310,12 +323,12 @@ color: #065C0C;
 margin-left: 120px;
 font-size: 30px;
 font-family:'Montserrat',sans-serif;
-margin-left: 300px;
+margin-left: 350px;
 }
 
 #etape3 p{
     font-size: 26px;
-    margin-left: 20px;
+    margin-left: 60px;
     font-family:'open sans',sans-serif;
 }
 
@@ -327,7 +340,7 @@ margin-left: 300px;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-     margin-left: 300px;
+     margin-left: 350px;
 
 }
 
@@ -365,7 +378,7 @@ margin-left: 300px;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-     margin-left: 300px;
+     margin-left: 350px;
 
 }
 
@@ -400,7 +413,7 @@ font-family:'Montserrat',sans-serif;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-    margin-left: 300px;
+    margin-left: 350px;
 
 
 }
@@ -412,7 +425,7 @@ margin-top: -350px;
 
 }
 
-
+/*page de mise en place*/
 .etapesmise{
     background-color:#E8F5F1;
 }
@@ -434,12 +447,20 @@ margin-top: -350px;
 }
 
 .etapesmise ol  a  {
+ display:flex;
+ flex-direction: column;
  font-size: 26px;
  color:black;
  text-decoration: none;
  font-family:'open sans',sans-serif;
-
+ margin-left: 70px;
+ transition: transform 0.3s ease ; color: 0.3s ease;
 }
+
+.etapesmise ol  a :hover {
+    transform: scale(1.1);
+     color:#90EE90;}
+
 
 .pepi1{
     font-size: 25px;
@@ -449,14 +470,14 @@ margin-top: -350px;
 .mised p{
  font-family:'open sans',sans-serif;
  font-size: 25px;
-    margin-left: 20px;
+    margin-left: 60px;
 
 }
 
 .mised h2{
     color:#29D634;
     font-family:'Montserrat',sans-serif;
-    margin-left: 20px;
+    margin-left: 60px;
 
 }
 
@@ -475,7 +496,7 @@ font-family:'Montserrat',sans-serif;
 
 #etape6 p{
     font-size: 26px;
-    margin-left: 20px;
+    margin-left: 90px;
     padding-bottom: 50px;
     font-family:'open sans',sans-serif;
 }
@@ -488,7 +509,7 @@ font-family:'Montserrat',sans-serif;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-    margin-left: 300px;
+    margin-left: 370px;
 
 
 }
@@ -515,7 +536,7 @@ font-family:'Montserrat',sans-serif;
 
 #etape7 p{
     font-size: 26px;
-    margin-left: 20px;
+    margin-left: 80px;
     padding-bottom: 50px;
     font-family:'open sans',sans-serif;
 }
@@ -528,7 +549,7 @@ font-family:'Montserrat',sans-serif;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-    margin-left: 300px;
+    margin-left: 370px;
 
 
 }
@@ -536,7 +557,7 @@ font-family:'Montserrat',sans-serif;
 #etape7 video{
 margin-left:1000px;
 margin-top: -300px;
-padding-bottom: 250px;
+padding-bottom: 270px;
 
 }
 
@@ -554,7 +575,7 @@ font-family:'Montserrat',sans-serif;
 
 #etape8 p{
     font-size: 26px;
-    margin-left: 20px;
+    margin-left: 70px;
     padding-bottom: 50px;
     font-family:'open sans',sans-serif;
 }
@@ -567,7 +588,7 @@ font-family:'Montserrat',sans-serif;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-    margin-left: 300px;
+    margin-left: 370px;
 
 
 }
@@ -593,7 +614,7 @@ font-family:'Montserrat',sans-serif;
 
 #etape9 p{
     font-size: 26px;
-    margin-left: 20px;
+    margin-left: 70px;
     padding-bottom: 50px;
     font-family:'open sans',sans-serif;
 }
@@ -606,7 +627,7 @@ font-family:'Montserrat',sans-serif;
     text-decoration: none;
     color: white;
     font-family:'Montserrat',sans-serif;
-    margin-left: 300px;
+    margin-left: 370px;
     text-decoration: none;
 }
     
