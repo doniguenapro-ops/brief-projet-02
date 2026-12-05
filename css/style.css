@@ -87,6 +87,15 @@ main{
     margin-top: -150px;
 }
 
+.presentation img {
+    animation:zoom 3s  ease-in-out infinite alternate;
+}
+@keyframes zoom {
+    from{ scale: 1.15;}
+    to{scale: 1.; }
+    
+}
+
 .presentation p {
  font-size: 26px;
  font-family:'open sans',sans-serif;
@@ -621,7 +630,7 @@ font-family:'Montserrat',sans-serif;
 
 #etape9  a h4 {
     background-color:green ;
-    width: 250px;
+    width: 280px;
     font-size: 30px;
     border-radius: 10%;
     text-decoration: none;
@@ -647,4 +656,117 @@ padding-bottom:250px; ;
     font-family:'open sans',sans-serif;
 
 }
+
+/*mode sombre*/
+
+#modesombre{
+    background-color: blue;
+     width: 130px;
+    color: white;
+    margin-left: 500px;
+    display:flex;
+    flex-direction: row;
+    justify-self: end  ;
+    border-radius: 20px;
+    padding: 5px;
+    margin: 5px    ;
+}
+
+#modesombre:hover{
+    background-color: green;
+
+}
+
+body.mode-sombre{
+    background-color: #0f1714;
+    color:white
+}
+
+body.mode-sombre .header{
+   background-color: #e6ece8;
+}
+
+body.mode-sombre .header ul li a{
+    color: black;
+}
+
+body.mode-sombre .header p a{
+    color: black;
+}
+
+
+body.mode-sombre .pepiniere{
+    background-color:#18241d;
+}
+
+body.mode-sombre .presentation{
+     background-color:#18241d;
+
+}
+
+body.mode-sombre .Mise{
+    background-color:#18241d;
+
+}
+
+body.mode-sombre .contact{
+    background-color:#18241d;
+
+}
+
+body.mode-sombre .etapespepi{
+    background-color:#18241d;
+}
+
+body.mode-sombre #etape1{
+    background-color:#18241d;
+}
+
+body.mode-sombre #etape2{
+    background-color:black;
+}
+
+body.mode-sombre #etape3{
+    background-color:#18241d;
+}
+body.mode-sombre #etape4{
+    background-color:black;
+}
+body.mode-sombre #etape5{
+    background-color:#18241d;
+}
+body.mode-sombre #etape6{
+    background-color:#18241d;
+}
+body.mode-sombre #etape7{
+    background-color:black;
+}
+body.mode-sombre #etape8{
+    background-color:#18241d;
+}
+body.mode-sombre #etape9{
+    background-color:black;
+}
+
+body.mode-sombre .etapesmise{
+    background-color:black;
+}
+
+body.mode-sombre .etapespepi ol  a{
+    color: white;
+}
+
+body.mode-sombre .etapesmise ol  a{
+    color: white;
+}
+
+body.mode-sombre .contact1 ul li a{
+  color: white;  
+}
+
+
+
+
+
+
 
